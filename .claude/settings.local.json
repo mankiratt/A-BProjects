@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls /c/Users/Home/AppData/Local/Temp/ | grep -i puppet *)",
+      "Read(//c/Users/Home/AppData/Local/Temp//**)",
+      "Read(//c/Users/Home/AppData/Roaming/npm/**)",
+      "Read(//c/Users/Home/**)",
+      "Bash(curl -s http://localhost:3000)"
+    ]
+  }
+}
